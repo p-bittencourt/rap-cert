@@ -1,0 +1,20 @@
+@EndUserText.label : 'Certificate'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdlrap_certifica {
+
+  key madnt          : abap.clnt not null;
+  key cert_uuid      : sysuuid_x16 not null;
+  matnr              : matnr;
+  version            : zbc_version;
+  cert_status        : zbc_status;
+  cert_ce            : zbc_ce;
+  cert_gs            : zbc_gs;
+  cert_fcc           : zbc_fcc;
+  cert_iso           : zbc_iso;
+  cert_tuev          : zbc_tuev;
+  local_last_changed : timestampl;
+
+}
