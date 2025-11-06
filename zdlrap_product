@@ -1,0 +1,12 @@
+@EndUserText.label : 'Product'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdlrap_product {
+
+  key mandt   : abap.clnt not null;
+  key matnr   : matnr not null;
+  description : abap.char(50);
+
+}
